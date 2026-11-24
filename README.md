@@ -1,8 +1,8 @@
 # KI-Inventar
 
-**Was nicht im Register steht, wird nicht eingestuft, nicht dokumentiert und nicht überwacht.** Das Inventar ist der erste Schritt und der, der am längsten dauert — nicht wegen der Felder, sondern wegen der Suche.
+**Was nicht im Register steht, wird nicht eingestuft, nicht dokumentiert und nicht überwacht.** Das Inventar ist der erste Schritt und der, der am längsten dauert – nicht wegen der Felder, sondern wegen der Suche.
 
-*The AI register: what belongs in it, how to find the systems nobody registered, and why completeness has to be evidenced rather than claimed.*
+**English:** [README.en.md](README.en.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 Der kleinere Teil der KI in einem Unternehmen wurde als KI-Projekt beschafft. Der größere steckt in eingekaufter Software, hängt an einer Schnittstelle oder ist eine Funktion, die ein Anbieter im letzten Release ergänzt hat.
 
-Wer eine Rundmail schreibt — „welche KI-Tools nutzt ihr?" — bekommt die bekannten Fälle zurück. Das ist kein Inventar, sondern eine Liste dessen, woran sich Leute erinnern.
+Wer eine Rundmail schreibt – „welche KI-Tools nutzt ihr?" – bekommt die bekannten Fälle zurück. Das ist kein Inventar, sondern eine Liste dessen, woran sich Leute erinnern.
 
 ## Fünf Quellen, und was nur die jeweilige findet
 
@@ -22,7 +22,7 @@ Wer eine Rundmail schreibt — „welche KI-Tools nutzt ihr?" — bekommt die be
 | **Netzprotokolle, aggregiert** | Dienste ohne Vertrag und ohne Anmeldung | Nutzung auf privaten Geräten |
 | **Release-Notes bestehender Software** | nachträglich ergänzte KI-Funktionen | nichts, aber nur wenn jemand liest |
 
-Die rechte Spalte ist der Grund, warum eine Quelle nicht genügt. Und die letzte Zeile ist der häufigste Fall: Ein CRM bekommt eine Zusammenfassungsfunktion, ein Bewerbungstool eine Vorsortierung. Es gibt kein Projekt, keine Beschaffung, keinen Antrag — und ab diesem Release verarbeitet ein KI-System personenbezogene Daten.
+Die rechte Spalte ist der Grund, warum eine Quelle nicht genügt. Und die letzte Zeile ist der häufigste Fall: Ein CRM bekommt eine Zusammenfassungsfunktion, ein Bewerbungstool eine Vorsortierung. Es gibt kein Projekt, keine Beschaffung, keinen Antrag – und ab diesem Release verarbeitet ein KI-System personenbezogene Daten.
 
 **Was in einer Prüfung zählt, ist nicht die Behauptung der Vollständigkeit, sondern der Nachweis der Suche.** Festhalten: welche Quellen, wann, mit welchem Ergebnis. Siehe [Wie man findet, was niemand gemeldet hat](./knowledge-base/eu-ai-act/provider-and-model-registers.md).
 
@@ -30,7 +30,7 @@ Die rechte Spalte ist der Grund, warum eine Quelle nicht genügt. Und die letzte
 
 Nicht je Werkzeug. Ein Sprachmodell, das in drei Fachbereichen für drei Zwecke läuft, braucht drei Einträge: Die Einstufung, die Betroffenen und die Aufsicht unterscheiden sich.
 
-Die Versuchung, es anders zu machen, ist groß — ein Eintrag ist weniger Arbeit. Der Preis fällt später an: Eine Einstufung über drei Zwecke muss sich an der riskantesten orientieren, und dann gelten für alle drei Pflichten, die nur für einen nötig wären.
+Die Versuchung, es anders zu machen, ist groß – ein Eintrag ist weniger Arbeit. Der Preis fällt später an: Eine Einstufung über drei Zwecke muss sich an der riskantesten orientieren, und dann gelten für alle drei Pflichten, die nur für einen nötig wären.
 
 ## Die drei Felder, die am häufigsten fehlen
 
@@ -66,12 +66,14 @@ Alle drei stehen in der [Feldliste](./knowledge-base/eu-ai-act/inventory-fields.
 
 Maschinenlesbar: [framework/simpleact-framework.json](./framework/simpleact-framework.json) · [llms.txt](./llms.txt)
 
+Alle Pflichten und Fristen als JSON, YAML und Kalenderdatei: [eu-ai-act-dataset](https://github.com/SimpleAct-Compliance/eu-ai-act-dataset)
+
 ## Davor und danach
 
-- gleichzeitig: [Anbieterregister](https://github.com/SimpleAct-Compliance/simpleact-model-vendor-register) — wer liefert das Modell, mit welchen Zusagen
-- danach: [Risikoeinstufung](https://github.com/SimpleAct-Compliance/simpleact-ai-risk-classification-eu) — welche Klasse je Einsatzzweck
+- gleichzeitig: [Anbieterregister](https://github.com/SimpleAct-Compliance/simpleact-model-vendor-register) – wer liefert das Modell, mit welchen Zusagen
+- danach: [Risikoeinstufung](https://github.com/SimpleAct-Compliance/simpleact-ai-risk-classification-eu) – welche Klasse je Einsatzzweck
 - übergreifend: [Governance-Rahmenwerk](https://github.com/SimpleAct-Compliance/simpleact-ai-governance-framework)
-- Anbindung: [Integrationen](https://github.com/SimpleAct-Compliance/simpleact-integrations-apis) — damit Register sich füllen statt gepflegt zu werden
+- Anbindung: [Integrationen](https://github.com/SimpleAct-Compliance/simpleact-integrations-apis) – damit Register sich füllen statt gepflegt zu werden
 
 ## In Software umsetzen
 
@@ -79,4 +81,4 @@ Maschinenlesbar: [framework/simpleact-framework.json](./framework/simpleact-fram
 
 ## Stand und Lizenz
 
-Zuletzt aktualisiert: 2026-10-03 · MIT — frei nutzbar, auch kommerziell. Keine Rechtsberatung.
+Zuletzt aktualisiert: 2026-11-24 · MIT – frei nutzbar, auch kommerziell. Keine Rechtsberatung.
