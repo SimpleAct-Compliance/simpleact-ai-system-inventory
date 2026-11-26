@@ -34,10 +34,10 @@ Die letzte Zeile wird selten gemacht und zeigt am meisten: Wer achtzehnmal als E
 | Auslöser | Bemerkt man ihn ohne Vorkehrung? |
 |---|---|
 | Zweckbestimmung geändert | meist ja, über den Fachbereich |
-| Modellwechsel beim Anbieter | **nein** — Testsatz nötig |
+| Modellwechsel beim Anbieter | **nein** – Testsatz nötig |
 | neue Datenquelle oder Datenart | oft nicht |
 | erweiterter Nutzerkreis | manchmal |
-| Aufsicht entfallen oder geschwächt | **nein** — Kennzahl nötig |
+| Aufsicht entfallen oder geschwächt | **nein** – Kennzahl nötig |
 | Rechtsänderung | nur mit zuständiger Stelle |
 
 Für die drei Nein-Zeilen braucht es eine eigene Vorkehrung, sonst ist der Auslöser bloß eine Zeile in einer Liste.
@@ -53,7 +53,7 @@ Für die drei Nein-Zeilen braucht es eine eigene Vorkehrung, sonst ist der Ausl�
 
 ## Die turnusmäßige Prüfung
 
-Verkürzt — fünf Fragen je Eintrag:
+Verkürzt – fünf Fragen je Eintrag:
 
 1. Stimmt der Einsatzzweck noch, wörtlich?
 2. Ist der Eigentümer noch im Haus und noch zuständig?
@@ -61,7 +61,7 @@ Verkürzt — fünf Fragen je Eintrag:
 4. Wie viele Ausgaben wurden im letzten Monat geändert?
 5. Ist ein Auslöser eingetreten, der nicht gemeldet wurde?
 
-Frage 5 ist unangenehm und notwendig. Wenn sie häufig mit Ja beantwortet wird, funktioniert der Meldeweg nicht — und das ist ein Befund über das Verfahren, nicht über die Person.
+Frage 5 ist unangenehm und notwendig. Wenn sie häufig mit Ja beantwortet wird, funktioniert der Meldeweg nicht – und das ist ein Befund über das Verfahren, nicht über die Person.
 
 ## Prüfprotokoll
 
@@ -73,7 +73,7 @@ Eine Zeile mit „keine Änderung" ist wertvoll: Sie belegt, dass geprüft wurde
 
 ## Suchprotokoll
 
-Getrennt vom Prüfprotokoll, weil es eine andere Frage beantwortet — nicht „ist der Eintrag aktuell", sondern „fehlt ein Eintrag".
+Getrennt vom Prüfprotokoll, weil es eine andere Frage beantwortet – nicht „ist der Eintrag aktuell", sondern „fehlt ein Eintrag".
 
 | Datum | Quelle | Zeitraum | Durch | Neue Einträge | Bemerkung |
 |---|---|---|---|---|---|

@@ -41,10 +41,10 @@ Das Repository zu den Integrationen ist für ein Inventar das wichtigste der Lis
 | [DSFA und FRIA](https://github.com/SimpleAct-Compliance/simpleact-dpia-dsfa-workflow) | Art. 35 DSGVO und Art. 27 AI Act |
 | [Datenschutzverletzungen](https://github.com/SimpleAct-Compliance/simpleact-gdpr-data-breach-management) | Art. 33 und 34 |
 
-Verarbeitet ein System personenbezogene Daten, braucht es **zwei** Einträge: einen im KI-Inventar und einen im Verarbeitungsverzeichnis. Sie sollten sich gegenseitig verweisen statt doppelt geführt zu werden — Doppelpflege ist der häufigste Grund, aus dem Register veralten.
+Verarbeitet ein System personenbezogene Daten, braucht es **zwei** Einträge: einen im KI-Inventar und einen im Verarbeitungsverzeichnis. Sie sollten sich gegenseitig verweisen statt doppelt geführt zu werden – Doppelpflege ist der häufigste Grund, aus dem Register veralten.
 
 ## Tarifgenaue Anbieterangaben
 
-Was einzelne KI-Werkzeuge **tatsächlich** pro Tarif zusagen — Auftragsverarbeitung, Trainingsnutzung, Verarbeitungsort, Unterauftragsverarbeiter — führt SimpleAct als öffentliches Register mit Quelle und Prüfdatum je Angabe: **[actcomp.de](https://actcomp.de)**
+Was einzelne KI-Werkzeuge **tatsächlich** pro Tarif zusagen – Auftragsverarbeitung, Trainingsnutzung, Verarbeitungsort, Unterauftragsverarbeiter – führt SimpleAct als öffentliches Register mit Quelle und Prüfdatum je Angabe: **[actcomp.de](https://actcomp.de)**
 
 Das ist für das Feld „Tarif" im Inventareintrag die praktische Abkürzung.

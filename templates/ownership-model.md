@@ -12,7 +12,7 @@ Drei Rollen je Eintrag. Die Abgrenzung ist wichtiger als die Namen: Was eine Rol
 
 **Darf nicht:** die eigene Arbeit freigeben.
 
-**Warum Fachbereich und nicht Compliance:** Eine zentrale Stelle, die achtzig Einträge pflegt, kann bei keinem sagen, ob er noch stimmt. Sie kann die Felder ausfüllen, aber sie merkt nicht, dass der Vertrieb das Werkzeug seit drei Monaten auch für Angebote benutzt. Der Fachbereich merkt es — er braucht nur einen Weg, das zu melden, der weniger Aufwand ist als es zu lassen.
+**Warum Fachbereich und nicht Compliance:** Eine zentrale Stelle, die achtzig Einträge pflegt, kann bei keinem sagen, ob er noch stimmt. Sie kann die Felder ausfüllen, aber sie merkt nicht, dass der Vertrieb das Werkzeug seit drei Monaten auch für Angebote benutzt. Der Fachbereich merkt es – er braucht nur einen Weg, das zu melden, der weniger Aufwand ist als es zu lassen.
 
 **Was die Rolle braucht, um sie ausüben zu können:** Zeit, benannt in Stunden. Eine Zuständigkeit ohne Zeitbudget ist eine Hoffnung.
 
@@ -20,7 +20,7 @@ Drei Rollen je Eintrag. Die Abgrenzung ist wichtiger als die Namen: Was eine Rol
 
 **Wer:** eine Person, die nicht der Eigentümer ist. In kleinen Organisationen oft Datenschutz, Compliance oder die Leitungsebene.
 
-**Aufgabe:** Nachsehen, ob der Eintrag stimmt — nicht, ob er gefüllt ist. Dazu gehört, einmal das System selbst anzusehen.
+**Aufgabe:** Nachsehen, ob der Eintrag stimmt – nicht, ob er gefüllt ist. Dazu gehört, einmal das System selbst anzusehen.
 
 **Darf nicht:** mit dem Eigentümer identisch sein.
 
@@ -57,11 +57,11 @@ Nicht verhandelbar ist nur eines: **Eigentümer und Prüfer sind nicht dieselbe 
 
 ## Was die Zuständigkeitstabelle zusätzlich zeigt
 
-Wenn eine Person in der Tabelle achtzehnmal als Eigentümer steht, ist das keine Governance, sondern eine Dokumentation der Überlast. Die Tabelle einmal nach Häufigkeit zu sortieren, ist eine der nützlichsten Auswertungen überhaupt — sie macht sichtbar, was sonst erst auffällt, wenn die Person kündigt.
+Wenn eine Person in der Tabelle achtzehnmal als Eigentümer steht, ist das keine Governance, sondern eine Dokumentation der Überlast. Die Tabelle einmal nach Häufigkeit zu sortieren, ist eine der nützlichsten Auswertungen überhaupt – sie macht sichtbar, was sonst erst auffällt, wenn die Person kündigt.
 
 ## Vertretung
 
-Für jede Rolle eine Vertretung, mit Namen. Die praktische Probe: Wenn der Eigentümer vier Wochen im Urlaub ist und der Anbieter in dieser Zeit das Modell tauscht — wer bemerkt es?
+Für jede Rolle eine Vertretung, mit Namen. Die praktische Probe: Wenn der Eigentümer vier Wochen im Urlaub ist und der Anbieter in dieser Zeit das Modell tauscht – wer bemerkt es?
 
 ## Zuordnungstabelle
 

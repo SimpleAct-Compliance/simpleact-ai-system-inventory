@@ -1,6 +1,6 @@
 # Was die Einstufung vom Inventar braucht
 
-Dieses Repository stuft nicht ein. Es liefert die Angaben, auf denen eine Einstufung aufbaut — und es ist nützlich zu wissen, welche das sind, weil sonst Felder gepflegt werden, die niemand braucht, während die gebrauchten leer bleiben.
+Dieses Repository stuft nicht ein. Es liefert die Angaben, auf denen eine Einstufung aufbaut – und es ist nützlich zu wissen, welche das sind, weil sonst Felder gepflegt werden, die niemand braucht, während die gebrauchten leer bleiben.
 
 Die Einstufung selbst: [Risikoeinstufung](https://github.com/SimpleAct-Compliance/simpleact-ai-risk-classification-eu)
 
@@ -22,11 +22,11 @@ Daran ist ablesbar, welche Felder keine Fleißarbeit sind: **berührter Bereich*
 
 ### Was die Ausgabe auslöst
 
-Nicht, was das System tut — was danach passiert. Ein Vorschlag und eine Festlegung sind zwei Risiken. Wird der Vorschlag aber in 98 von 100 Fällen übernommen, ist der Unterschied praktisch keiner. Genau diese Zahl entscheidet darüber, ob die Ausnahme nach Art. 6 Abs. 3 trägt.
+Nicht, was das System tut – was danach passiert. Ein Vorschlag und eine Festlegung sind zwei Risiken. Wird der Vorschlag aber in 98 von 100 Fällen übernommen, ist der Unterschied praktisch keiner. Genau diese Zahl entscheidet darüber, ob die Ausnahme nach Art. 6 Abs. 3 trägt.
 
 ### Grad der menschlichen Aufsicht
 
-Für die Ausnahme nach Art. 6 Abs. 3 ist entscheidend, ob das System eine menschliche Bewertung **ersetzt** oder nur vorbereitet. Dafür genügt ein Häkchen bei Aufsicht nicht. Gebraucht wird: wer, mit welcher Befugnis, in welcher Zeit — und wie oft tatsächlich widersprochen wurde.
+Für die Ausnahme nach Art. 6 Abs. 3 ist entscheidend, ob das System eine menschliche Bewertung **ersetzt** oder nur vorbereitet. Dafür genügt ein Häkchen bei Aufsicht nicht. Gebraucht wird: wer, mit welcher Befugnis, in welcher Zeit – und wie oft tatsächlich widersprochen wurde.
 
 ### Wird profiliert
 
@@ -34,7 +34,7 @@ Die Rückausnahme: Wird Profiling natürlicher Personen vorgenommen, greift die 
 
 ## Was das Inventar nicht entscheiden muss
 
-Es muss nicht festlegen, ob ein System hochriskant ist. Es muss die Angaben liefern, mit denen das entscheidbar ist — und ein Feld haben, in dem **nicht bewertet** mit Person und Termin stehen darf.
+Es muss nicht festlegen, ob ein System hochriskant ist. Es muss die Angaben liefern, mit denen das entscheidbar ist – und ein Feld haben, in dem **nicht bewertet** mit Person und Termin stehen darf.
 
 Diese Trennung macht die Erstaufnahme überhaupt möglich. Ein Inventar, das erst vollständig ist, wenn alle Einstufungen vorliegen, wird nie vollständig. Achtzig Einträge, davon zwanzig eingestuft und sechzig als offen mit Verantwortlichem und Termin markiert, sind ein brauchbarer Zustand.
 
@@ -45,7 +45,7 @@ Diese Trennung macht die Erstaufnahme überhaupt möglich. Ein Inventar, das ers
 | rechtliche Klasse | welche Pflichten die Verordnung auslöst |
 | interne Risikoeinschätzung | wie dringend es uns ist |
 
-Getrennt halten. Ein Werkzeug, das Angebotstexte erzeugt, berührt keine Pflicht der Verordnung und kostet bei Halluzinationen Geld — rechtlich minimal, betrieblich mittel. In einer Spalte vermengt, entsteht Überregulierung oder eine Lücke.
+Getrennt halten. Ein Werkzeug, das Angebotstexte erzeugt, berührt keine Pflicht der Verordnung und kostet bei Halluzinationen Geld – rechtlich minimal, betrieblich mittel. In einer Spalte vermengt, entsteht Überregulierung oder eine Lücke.
 
 ## Die Pflicht ohne Klasse
 

@@ -4,7 +4,7 @@ Die Frage „ist das ein KI-System?" ist für das Inventar weniger wichtig, als 
 
 ## KI-System (Art. 3 Nr. 1)
 
-Ein maschinengestütztes System, das mit einem Maß an Autonomie betrieben wird, nach dem Einsatz anpassungsfähig sein kann und aus Eingaben ableitet, wie Ausgaben zu erzeugen sind — Vorhersagen, Inhalte, Empfehlungen oder Entscheidungen.
+Ein maschinengestütztes System, das mit einem Maß an Autonomie betrieben wird, nach dem Einsatz anpassungsfähig sein kann und aus Eingaben ableitet, wie Ausgaben zu erzeugen sind – Vorhersagen, Inhalte, Empfehlungen oder Entscheidungen.
 
 ### Wo die Grenze liegt
 
@@ -17,23 +17,23 @@ Ein maschinengestütztes System, das mit einem Maß an Autonomie betrieben wird,
 | Sprachmodell über eine Schnittstelle | ja |
 | Statistische Vorhersage aus Verkaufsdaten | kommt darauf an, wie sie entstanden ist |
 
-Die unteren drei Zeilen sind einfach. Die oberen drei brauchen eine **Begründung im Eintrag** — auch wenn sie auf „kein KI-System" lautet. In einer Prüfung ist eine dokumentierte Negativbewertung ein Nachweis; ein fehlender Eintrag ist eine Lücke.
+Die unteren drei Zeilen sind einfach. Die oberen drei brauchen eine **Begründung im Eintrag** – auch wenn sie auf „kein KI-System" lautet. In einer Prüfung ist eine dokumentierte Negativbewertung ein Nachweis; ein fehlender Eintrag ist eine Lücke.
 
 ### Warum im Zweifel aufnehmen
 
-Ein Eintrag für ein Werkzeug, das sich als Nicht-KI erweist, kostet zwanzig Minuten. Ein fehlender Eintrag für ein Werkzeug, das doch eines war, kostet die Aussage, dass das Inventar vollständig ist. Deshalb: aufnehmen, bewerten, Ergebnis festhalten — auch wenn es „fällt nicht darunter" lautet.
+Ein Eintrag für ein Werkzeug, das sich als Nicht-KI erweist, kostet zwanzig Minuten. Ein fehlender Eintrag für ein Werkzeug, das doch eines war, kostet die Aussage, dass das Inventar vollständig ist. Deshalb: aufnehmen, bewerten, Ergebnis festhalten – auch wenn es „fällt nicht darunter" lautet.
 
 ## Einsatzzweck
 
 Kein Begriff der Verordnung, aber die Einheit, in der dieses Register arbeitet: **was ein System in einem bestimmten Zusammenhang für wen tut.**
 
-Ein Sprachmodell ist kein Einsatzzweck. „Kundenanfragen im Support vorsortieren" ist einer. „Bewerbungen im Personalbereich zusammenfassen" ist ein zweiter, und er ist rechtlich ein anderer Fall — selbst wenn beide dasselbe Modell über dieselbe Schnittstelle nutzen.
+Ein Sprachmodell ist kein Einsatzzweck. „Kundenanfragen im Support vorsortieren" ist einer. „Bewerbungen im Personalbereich zusammenfassen" ist ein zweiter, und er ist rechtlich ein anderer Fall – selbst wenn beide dasselbe Modell über dieselbe Schnittstelle nutzen.
 
 ## Zweckbestimmung (Art. 3 Nr. 12)
 
 Die Verwendung, für die ein System **vom Anbieter** vorgesehen ist, einschließlich des Nutzungskontexts.
 
-Im Inventar gehören beide Angaben getrennt: die Zweckbestimmung des Anbieters und der eigene Einsatzzweck. Weichen sie voneinander ab, ist das der Hinweis auf einen möglichen Rollenwechsel — siehe [scope-and-actors.md](./scope-and-actors.md).
+Im Inventar gehören beide Angaben getrennt: die Zweckbestimmung des Anbieters und der eigene Einsatzzweck. Weichen sie voneinander ab, ist das der Hinweis auf einen möglichen Rollenwechsel – siehe [scope-and-actors.md](./scope-and-actors.md).
 
 ## Eingebettete KI
 
@@ -52,11 +52,11 @@ Das ist für das Inventar eine nützliche Lesart, weil sie zur richtigen Maßnah
 | Status | Bedeutung |
 |---|---|
 | geplant | noch nicht in Benutzung |
-| Pilot | **in Benutzung** — siehe unten |
+| Pilot | **in Benutzung** – siehe unten |
 | in Betrieb | in Benutzung |
 | abgeschaltet | nicht mehr in Benutzung, Eintrag bleibt |
 
-„Pilot" ist kein Schutzraum. Wenn Beschäftigte ein System im Alltag benutzen, ist es in Betrieb genommen — auch wenn das Projekt so heißt und kein Budget hat. Die Forschungsausnahme der Verordnung greift hier nicht.
+„Pilot" ist kein Schutzraum. Wenn Beschäftigte ein System im Alltag benutzen, ist es in Betrieb genommen – auch wenn das Projekt so heißt und kein Budget hat. Die Forschungsausnahme der Verordnung greift hier nicht.
 
 Abgeschaltete Systeme bleiben im Register. In einer Prüfung wird gefragt, was zu einem bestimmten Zeitpunkt lief.
 

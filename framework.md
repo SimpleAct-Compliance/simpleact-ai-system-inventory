@@ -2,8 +2,8 @@
 
 Ein Inventar ist fertig, wenn drei Fragen beantwortbar sind:
 
-1. **Welche KI-Systeme gibt es** — und woher wissen wir, dass die Liste vollständig ist?
-2. **Wer verantwortet jeden einzelnen** — mit Namen?
+1. **Welche KI-Systeme gibt es** – und woher wissen wir, dass die Liste vollständig ist?
+2. **Wer verantwortet jeden einzelnen** – mit Namen?
 3. **Woran merkt jemand, wenn sich etwas ändert?**
 
 Frage 1 ist die schwierige. Die Antwort darauf ist nie „wir haben gefragt".
@@ -14,11 +14,11 @@ Frage 1 ist die schwierige. Die Antwort darauf ist nie „wir haben gefragt".
   Suchen (5 Quellen) -> Aufnehmen (8 Felder) -> Ergänzen -> Zuweisen
 ```
 
-**Suchen.** Beschaffung und Kreditorenliste, Auslagenerstattung, Anmeldedienst, aggregierte Netzprotokolle, Release-Notes bestehender Software. Jede Quelle findet etwas, das die anderen nicht finden. Protokollieren, welche Quelle wann durchsucht wurde — das ist der Nachweis.
+**Suchen.** Beschaffung und Kreditorenliste, Auslagenerstattung, Anmeldedienst, aggregierte Netzprotokolle, Release-Notes bestehender Software. Jede Quelle findet etwas, das die anderen nicht finden. Protokollieren, welche Quelle wann durchsucht wurde – das ist der Nachweis.
 
 **Aufnehmen.** Acht Felder, die der Fachbereich ohne Nachfrage beantworten kann. Mehr nicht: Ein Formular mit vierzig Feldern wird umgangen.
 
-**Ergänzen.** Modellversion, Unterauftragsverarbeiter, Vertragsgrundlage — von Leuten, die das beschaffen können.
+**Ergänzen.** Modellversion, Unterauftragsverarbeiter, Vertragsgrundlage – von Leuten, die das beschaffen können.
 
 **Zuweisen.** Je Eintrag ein Eigentümer im Fachbereich und ein Prüfer, der nicht derselbe ist.
 

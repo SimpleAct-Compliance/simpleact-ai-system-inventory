@@ -9,7 +9,7 @@ Das Inventar hält nicht nur fest, **was** da ist, sondern auch, in welcher Roll
 | **Anbieter** (Art. 3 Nr. 3) | entwickelt ein System oder bringt es unter eigenem Namen in Verkehr | eigene Entwicklung, oder eigener Name auf dem Produkt |
 | **Betreiber** (Art. 3 Nr. 4) | setzt ein System unter eigener Verantwortung ein | eingekauft, fremder Name |
 
-Die meisten Einträge eines gewöhnlichen Unternehmens lauten auf Betreiber. Genau deshalb wird das Feld oft ungeprüft gefüllt — und genau deshalb werden die Ausnahmen übersehen.
+Die meisten Einträge eines gewöhnlichen Unternehmens lauten auf Betreiber. Genau deshalb wird das Feld oft ungeprüft gefüllt – und genau deshalb werden die Ausnahmen übersehen.
 
 ## Die vier Fälle nach Art. 25
 
@@ -20,7 +20,7 @@ Ein Betreiber wird zum **Anbieter**, wenn er
 3. die **Zweckbestimmung** so ändert, dass das System zum Hochrisikosystem wird,
 4. ein nicht als Hochrisiko bestimmtes System für einen **Hochrisikozweck** einsetzt.
 
-Fall 4 ist der, den ein Inventar fangen muss. Die anderen drei haben einen Anlass — einen Vertrag, eine Entwicklung, eine Produktentscheidung. Fall 4 hat keinen: Niemand schließt einen Vertrag, niemand ändert Software. Es genügt, ein allgemeines Werkzeug in einem Anhang-III-Bereich einzusetzen.
+Fall 4 ist der, den ein Inventar fangen muss. Die anderen drei haben einen Anlass – einen Vertrag, eine Entwicklung, eine Produktentscheidung. Fall 4 hat keinen: Niemand schließt einen Vertrag, niemand ändert Software. Es genügt, ein allgemeines Werkzeug in einem Anhang-III-Bereich einzusetzen.
 
 **Deshalb steht im Inventar eine Frage, die wie Jura klingt und keine ist:**
 
@@ -30,7 +30,7 @@ Diese Frage kann der Fachbereich beantworten. Ein Jurist kann sie nicht stellen,
 
 ### Zwei Beispiele, die in Inventaren vorkommen
 
-**Sprachmodell sortiert Bewerbungen vor.** Das Werkzeug ist ein allgemeiner Dienst, nicht als Hochrisikosystem bestimmt. Der Einsatz liegt im Anhang-III-Bereich Beschäftigung. Die Organisation kann damit nach Art. 25 Anbieter eines Hochrisikosystems sein — mit Konformitätsbewertung, technischer Dokumentation und Registrierung.
+**Sprachmodell sortiert Bewerbungen vor.** Das Werkzeug ist ein allgemeiner Dienst, nicht als Hochrisikosystem bestimmt. Der Einsatz liegt im Anhang-III-Bereich Beschäftigung. Die Organisation kann damit nach Art. 25 Anbieter eines Hochrisikosystems sein – mit Konformitätsbewertung, technischer Dokumentation und Registrierung.
 
 **Textwerkzeug schreibt Kündigungsentwürfe.** Dasselbe Muster. Der Fachbereich hält es für eine Schreibhilfe.
 
@@ -44,7 +44,7 @@ In beiden Fällen ist die Antwort nicht zwangsläufig „ist verboten", sondern:
 | Händler | Weitergabe in der Lieferkette |
 | Bevollmächtigter | Anbieter außerhalb der EU braucht eine Vertretung in der Union |
 
-Für ein internes Inventar meist nachrangig — es sei denn, das eigene Unternehmen gibt KI-Systeme weiter.
+Für ein internes Inventar meist nachrangig – es sei denn, das eigene Unternehmen gibt KI-Systeme weiter.
 
 ## Räumliche Geltung (Art. 2)
 
@@ -60,7 +60,7 @@ Fürs Inventar heißt das: Der Sitz des Anbieters ist ein Feld, aber keine Entla
 | Forschung und Entwicklung | nur **vor** dem Inverkehrbringen oder der Inbetriebnahme |
 | rein private, nicht berufliche Nutzung | natürliche Personen |
 
-Die Forschungsausnahme wird regelmäßig auf interne Pilotprojekte angewandt, und das trägt nicht. Wenn Beschäftigte ein System im Arbeitsalltag benutzen, ist es in Betrieb genommen — unabhängig davon, wie das Projekt heißt oder ob es ein Budget hat. Im Inventar gehört es als „in Betrieb" geführt, mit Begründung, falls jemand es anders sieht.
+Die Forschungsausnahme wird regelmäßig auf interne Pilotprojekte angewandt, und das trägt nicht. Wenn Beschäftigte ein System im Arbeitsalltag benutzen, ist es in Betrieb genommen – unabhängig davon, wie das Projekt heißt oder ob es ein Budget hat. Im Inventar gehört es als „in Betrieb" geführt, mit Begründung, falls jemand es anders sieht.
 
 ## Was in den Eintrag gehört
 
@@ -68,7 +68,7 @@ Die Forschungsausnahme wird regelmäßig auf interne Pilotprojekte angewandt, un
 |---|---|
 | eigene Rolle | Anbieter / Betreiber |
 | Begründung | der Satz, der sie stützt |
-| Art. 25 geprüft | Datum, Ergebnis — auch bei Nein |
+| Art. 25 geprüft | Datum, Ergebnis – auch bei Nein |
 | Anhang-III-Bereich berührt | ja / nein, welcher |
 
 Ein geprüftes Nein mit Datum ist ein Nachweis. Ein leeres Feld ist eine Lücke.

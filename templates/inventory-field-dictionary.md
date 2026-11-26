@@ -1,6 +1,6 @@
 # Felderklärung
 
-Zum Weitergeben an die Leute, die den Eintrag ausfüllen sollen. Jedes Feld mit einem guten und einem schlechten Beispiel — das ist erfahrungsgemäß wirksamer als eine Definition.
+Zum Weitergeben an die Leute, die den Eintrag ausfüllen sollen. Jedes Feld mit einem guten und einem schlechten Beispiel – das ist erfahrungsgemäß wirksamer als eine Definition.
 
 ---
 
@@ -9,17 +9,17 @@ Zum Weitergeben an die Leute, die den Eintrag ausfüllen sollen. Jedes Feld mit 
 Ein Satz mit einem Verb: Was tut das System im Arbeitsalltag?
 
 - **gut:** „Fasst eingehende Supportanfragen zusammen und schlägt eine Kategorie vor."
-- **schlecht:** „Sprachmodell." — das ist das Werkzeug, nicht der Zweck
-- **schlecht:** „Effizienzsteigerung im Support." — daran ist nicht erkennbar, was passiert
+- **schlecht:** „Sprachmodell." – das ist das Werkzeug, nicht der Zweck
+- **schlecht:** „Effizienzsteigerung im Support." – daran ist nicht erkennbar, was passiert
 
 Wenn Ihnen zwei Sätze einfallen, sind es zwei Einträge.
 
 ## Status
 
-- **geplant** — noch nicht in Benutzung
-- **Pilot** — wird benutzt. Das ist kein Schutzraum: Wenn Kolleginnen und Kollegen es im Alltag verwenden, ist es in Betrieb
-- **in Betrieb** — wird benutzt
-- **abgeschaltet** — nicht mehr, Eintrag bleibt stehen
+- **geplant** – noch nicht in Benutzung
+- **Pilot** – wird benutzt. Das ist kein Schutzraum: Wenn Kolleginnen und Kollegen es im Alltag verwenden, ist es in Betrieb
+- **in Betrieb** – wird benutzt
+- **abgeschaltet** – nicht mehr, Eintrag bleibt stehen
 
 ## Gefunden über
 
@@ -33,7 +33,7 @@ Das wichtigste und am häufigsten leere Feld.
 - **gut:** „Anbieter gibt die Version nicht heraus; angefragt am 15.9.2026, keine Antwort"
 - **schlecht:** leer
 
-Der zweite Fall ist eine vollwertige Antwort. Ohne dieses Feld lässt sich nicht feststellen, dass der Anbieter das Modell getauscht hat — und damit beruht die Einstufung auf etwas, das es nicht mehr gibt.
+Der zweite Fall ist eine vollwertige Antwort. Ohne dieses Feld lässt sich nicht feststellen, dass der Anbieter das Modell getauscht hat – und damit beruht die Einstufung auf etwas, das es nicht mehr gibt.
 
 ## Tarif
 
@@ -50,7 +50,7 @@ Der Freitext ist wichtig: Dort landen Angaben, die niemand vorgesehen hat.
 
 ## Eingaben zum Training genutzt
 
-Drei zulässige Antworten: ja, nein, unbekannt — jeweils **mit Fundstelle**.
+Drei zulässige Antworten: ja, nein, unbekannt – jeweils **mit Fundstelle**.
 
 - **gut:** „nein, laut Nutzungsbedingungen Abschnitt 4.3, Stand 09/2026"
 - **gut:** „unbekannt; die Bedingungen äußern sich dazu nicht"
@@ -63,7 +63,7 @@ Eine Zusage ohne Fundstelle ist in einer Prüfung keine Zusage.
 Wen trifft die Ausgabe? Nicht, wer das System benutzt.
 
 - **gut:** „Bewerberinnen und Bewerber auf ausgeschriebene Stellen"
-- **schlecht:** „Mitarbeiter" — die bedienen es, betroffen sind andere
+- **schlecht:** „Mitarbeiter" – die bedienen es, betroffen sind andere
 
 ## Was die Ausgabe auslöst
 
@@ -84,7 +84,7 @@ Beispiele für Ja, die überraschen: ein Werkzeug, das Bewerbungen zusammenfasst
 
 ## Wer prüft die Ausgabe
 
-Name, Befugnis, Zeit — alle drei.
+Name, Befugnis, Zeit – alle drei.
 
 - **gut:** „Frau Meier, Teamleitung Support, kann jede Kategorie ändern, prüft stichprobenartig etwa 20 von 300 Fällen am Tag"
 - **schlecht:** „der Fachbereich"
@@ -96,7 +96,7 @@ Das gute Beispiel enthält eine unangenehme Zahl, und genau die macht es brauchb
 
 Wie oft wurde die Ausgabe tatsächlich korrigiert oder verworfen? Eine Schätzung ist erlaubt, Null ist eine Antwort.
 
-Fällt diese Zahl gegen Null, ist die Aufsicht formal geworden, ohne dass jemand das entschieden hätte. Das ist kein Vorwurf, sondern ein Befund — und einer, der sonst niemandem auffällt.
+Fällt diese Zahl gegen Null, ist die Aufsicht formal geworden, ohne dass jemand das entschieden hätte. Das ist kein Vorwurf, sondern ein Befund – und einer, der sonst niemandem auffällt.
 
 ## Eigentümer
 

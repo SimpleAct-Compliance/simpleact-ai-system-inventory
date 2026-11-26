@@ -13,11 +13,11 @@ Zu jedem Feld: wofür es gebraucht wird, und der typische Fehler.
 | Kennung | Verweise aus anderen Registern | fehlt, dann wird über Namen verwiesen, und der ändert sich |
 | **Einsatzzweck** | Einheit der Einstufung | der Produktname steht drin statt der Tätigkeit |
 | Werkzeug / Produkt | Zuordnung zum Vertrag | |
-| Fachbereich | Zuständigkeit | „unternehmensweit" — dann ist niemand zuständig |
+| Fachbereich | Zuständigkeit | „unternehmensweit" – dann ist niemand zuständig |
 | Status | ob es läuft | „Pilot" als Schutzraum verwendet |
 | In Betrieb seit | Zeitbezug in Prüfungen | |
 
-**Zum Einsatzzweck:** Die Probe ist ein Satz mit einem Verb. „Sprachmodell" ist keiner. „Fasst eingehende Supportanfragen zusammen und schlägt eine Kategorie vor" ist einer — und daran ist erkennbar, dass die Ausgabe eine Vorsortierung beeinflusst.
+**Zum Einsatzzweck:** Die Probe ist ein Satz mit einem Verb. „Sprachmodell" ist keiner. „Fasst eingehende Supportanfragen zusammen und schlägt eine Kategorie vor" ist einer – und daran ist erkennbar, dass die Ausgabe eine Vorsortierung beeinflusst.
 
 ## Anbieter und Modell
 
@@ -32,7 +32,7 @@ Zu jedem Feld: wofür es gebraucht wird, und der typische Fehler.
 | Vertragsgrundlage (AVV, SCC) | Nachweis | |
 | Tarif | Zusagen unterscheiden sich pro Tarif | |
 
-**Zu Modell und Version:** Das wichtigste und am häufigsten leere Feld. Ohne es lässt sich nicht feststellen, dass der Anbieter das Modell getauscht hat — und damit beruht die Einstufung auf etwas, das es nicht mehr gibt. Wenn der Anbieter die Version nicht herausgibt, gehört **das** ins Feld, mit Datum der Anfrage.
+**Zu Modell und Version:** Das wichtigste und am häufigsten leere Feld. Ohne es lässt sich nicht feststellen, dass der Anbieter das Modell getauscht hat – und damit beruht die Einstufung auf etwas, das es nicht mehr gibt. Wenn der Anbieter die Version nicht herausgibt, gehört **das** ins Feld, mit Datum der Anfrage.
 
 **Zum Tarif:** Trainingsnutzung, Verarbeitungsort und Unterauftragsverarbeiter unterscheiden sich häufig je Tarif desselben Anbieters. Ein Eintrag ohne Tarif ist in diesen drei Punkten nicht belastbar. Tarifgenaue Angaben: [actcomp.de](https://actcomp.de)
 
@@ -48,7 +48,7 @@ Zu jedem Feld: wofür es gebraucht wird, und der typische Fehler.
 | Aufbewahrung beim Anbieter | Löschkonzept | |
 | Verweis ins Verarbeitungsverzeichnis | Doppelpflege vermeiden | |
 
-**Zu besonderen Kategorien:** Der unterschätzte Fall sind Freitextfelder. Ein Supportformular, in das Kunden schreiben, was sie haben, enthält Gesundheitsdaten — unabhängig davon, ob das vorgesehen war.
+**Zu besonderen Kategorien:** Der unterschätzte Fall sind Freitextfelder. Ein Supportformular, in das Kunden schreiben, was sie haben, enthält Gesundheitsdaten – unabhängig davon, ob das vorgesehen war.
 
 **Zur Trainingsfrage:** „Unbekannt" ist eine ehrliche und häufige Antwort. Sie gehört mit der Stelle belegt, an der der Anbieter sich nicht äußert. Ein „nein" ohne Fundstelle ist in einer Prüfung wertlos.
 
@@ -57,7 +57,7 @@ Zu jedem Feld: wofür es gebraucht wird, und der typische Fehler.
 | Feld | Wofür | Typischer Fehler |
 |---|---|---|
 | Betroffenenkreis | Einstufung, DSFA | nur „Kunden" |
-| Was die Ausgabe auslöst | Einstufung | „Information" — aber sie wird übernommen |
+| Was die Ausgabe auslöst | Einstufung | „Information" – aber sie wird übernommen |
 | berührt Beschäftigung, Bildung, Kreditwürdigkeit, Strafverfolgung, Migration, Justiz, wesentliche Dienstleistungen oder kritische Infrastruktur? | **Anhang III und Art. 25** | fehlt ganz |
 
 **Zur letzten Zeile:** Das ist die Frage, die den Rollenwechsel nach Art. 25 sichtbar macht. Sie gehört ins Aufnahmeformular, nicht ins Jahresaudit, weil der Fachbereich sie beantworten kann und der Jurist sie nicht stellen kann, wenn er nichts von dem System weiß.

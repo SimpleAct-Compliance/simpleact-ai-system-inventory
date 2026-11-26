@@ -29,13 +29,13 @@ Hier liegen die Einzelabos: zwanzig Euro im Monat, von einer Fachkraft selbst be
 
 ### 3 Anmeldedienst (SSO)
 
-Die Liste der angebundenen Anwendungen. Sie ist vollständig für alles, was über die zentrale Anmeldung läuft, und blind für alles andere — was gleichzeitig ein Hinweis ist: Dienste mit eigener Anmeldung sind die, bei denen niemand die Vertragsbedingungen gelesen hat.
+Die Liste der angebundenen Anwendungen. Sie ist vollständig für alles, was über die zentrale Anmeldung läuft, und blind für alles andere – was gleichzeitig ein Hinweis ist: Dienste mit eigener Anmeldung sind die, bei denen niemand die Vertragsbedingungen gelesen hat.
 
 ### 4 Netzprotokolle, aggregiert
 
 Welche Dienste aus dem Unternehmensnetz erreicht werden. Das ist die einzige Quelle, die Dienste ohne Vertrag und ohne Anmeldung findet.
 
-**Wichtig und nicht verhandelbar:** aggregiert auswerten, nicht personenbezogen. Gefragt ist „welche Dienste werden genutzt", nicht „wer nutzt was". Die personenbezogene Auswertung wäre eine Verhaltenskontrolle mit eigenen Rechtsfragen — Beteiligung des Betriebsrats, Rechtsgrundlage, Zweckbindung — und sie zerstört die Mitarbeit, auf die das Inventar angewiesen ist. Wer einmal so sucht, bekommt beim nächsten Mal keine Meldungen mehr.
+**Wichtig und nicht verhandelbar:** aggregiert auswerten, nicht personenbezogen. Gefragt ist „welche Dienste werden genutzt", nicht „wer nutzt was". Die personenbezogene Auswertung wäre eine Verhaltenskontrolle mit eigenen Rechtsfragen – Beteiligung des Betriebsrats, Rechtsgrundlage, Zweckbindung – und sie zerstört die Mitarbeit, auf die das Inventar angewiesen ist. Wer einmal so sucht, bekommt beim nächsten Mal keine Meldungen mehr.
 
 **Belegen:** Zeitraum, Auswertungsebene, dass nicht personenbezogen ausgewertet wurde.
 
@@ -51,7 +51,7 @@ Beim Anbieter nachfragen ist zulässig und sinnvoll. Drei Fragen genügen:
 
 1. Welche Funktionen des Produkts verwenden KI oder maschinelles Lernen?
 2. Welches Modell liegt zugrunde, von wem, in welcher Version?
-3. Werden unsere Eingaben zum Training verwendet — und wo steht das?
+3. Werden unsere Eingaben zum Training verwendet – und wo steht das?
 
 Die dritte Frage mit dem Nachsatz. Eine Zusage ohne Fundstelle ist in einer Prüfung keine Zusage.
 

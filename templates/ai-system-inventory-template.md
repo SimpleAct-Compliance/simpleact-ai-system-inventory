@@ -44,7 +44,7 @@ Wenn der Anbieter die Modellversion nicht herausgibt, gehört **das** ins Feld, 
 | Besondere Kategorien (Art. 9 DSGVO)? | ja / nein |
 | Biometrische Daten? | ja / nein |
 | Freitexteingaben möglich? | ja / nein |
-| Eingaben zum Training genutzt? | ja / nein / unbekannt — Fundstelle: |
+| Eingaben zum Training genutzt? | ja / nein / unbekannt – Fundstelle: |
 | Aufbewahrung beim Anbieter | |
 | Verweis ins Verarbeitungsverzeichnis | |
 

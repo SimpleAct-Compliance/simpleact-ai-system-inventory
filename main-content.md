@@ -1,4 +1,4 @@
-# KI-Inventar — Volltext
+# KI-Inventar – Volltext
 
 Dieses Dokument fasst das Repository in einem Stück zusammen. Die Einzeldokumente gehen jeweils tiefer.
 
@@ -8,7 +8,7 @@ Die Reihenfolge ist Inventar, Einstufung, Pflichten, Nachweise, Überwachung. Je
 
 Ein Haus mit fünf von acht Systemen im Register hat deshalb keine zu 62 % erfüllte Compliance. Es hat drei Systeme, über die niemand etwas sagen kann.
 
-Die Verschiebung von Anhang III durch den Digital Omnibus (Verordnung (EU) 2026/1744) auf den 2.12.2027 betrifft den **Pflichtenkatalog** für Hochrisikosysteme — nicht das Inventar. Das Inventar ist die Voraussetzung dafür, überhaupt zu wissen, ob man betroffen ist. Und **Art. 50 Transparenz gilt seit 2.8.2026**: Wer einen Chatbot betreibt, hat eine Kennzeichnungspflicht und kann sie nur erfüllen, wenn er weiß, welche Chatbots es gibt.
+Die Verschiebung von Anhang III durch den Digital Omnibus (Verordnung (EU) 2026/1744) auf den 2.12.2027 betrifft den **Pflichtenkatalog** für Hochrisikosysteme – nicht das Inventar. Das Inventar ist die Voraussetzung dafür, überhaupt zu wissen, ob man betroffen ist. Und **Art. 50 Transparenz gilt seit 2.8.2026**: Wer einen Chatbot betreibt, hat eine Kennzeichnungspflicht und kann sie nur erfüllen, wenn er weiß, welche Chatbots es gibt.
 
 ## Das eigentliche Problem
 
@@ -18,7 +18,7 @@ Eine Rundmail bringt deshalb die bekannten Fälle und nicht das Inventar. Sie fi
 
 ## Die fünf Quellen
 
-**Beschaffung und Kreditorenliste** findet eingekaufte Werkzeuge mit Vertrag, nicht die kostenlosen. **Auslagenerstattung** findet die Einzelabos, die an der Beschaffung vorbeigehen. Der **Anmeldedienst** findet, was über die zentrale Anmeldung läuft, und ist blind für Dienste mit eigener Anmeldung — was selbst ein Hinweis ist. **Aggregierte Netzprotokolle** finden Dienste ohne Vertrag und ohne Anmeldung. **Release-Notes bestehender Software** finden nachträglich ergänzte KI-Funktionen, aber nur, wenn jemand sie liest.
+**Beschaffung und Kreditorenliste** findet eingekaufte Werkzeuge mit Vertrag, nicht die kostenlosen. **Auslagenerstattung** findet die Einzelabos, die an der Beschaffung vorbeigehen. Der **Anmeldedienst** findet, was über die zentrale Anmeldung läuft, und ist blind für Dienste mit eigener Anmeldung – was selbst ein Hinweis ist. **Aggregierte Netzprotokolle** finden Dienste ohne Vertrag und ohne Anmeldung. **Release-Notes bestehender Software** finden nachträglich ergänzte KI-Funktionen, aber nur, wenn jemand sie liest.
 
 Zu den Netzprotokollen gehört eine Grenze: aggregiert auswerten, nicht personenbezogen. Gefragt ist, welche Dienste genutzt werden, nicht wer was nutzt. Die personenbezogene Auswertung wäre eine Verhaltenskontrolle mit eigenen Rechtsfragen, und sie zerstört die Mitarbeit, auf die das Inventar angewiesen ist.
 
@@ -26,9 +26,9 @@ Zu den Netzprotokollen gehört eine Grenze: aggregiert auswerten, nicht personen
 
 ## Ein Eintrag je Einsatzzweck
 
-Nicht je Werkzeug. Ein Sprachmodell, das in drei Fachbereichen für drei Zwecke läuft, braucht drei Einträge: Einstufung, Betroffene und Aufsicht unterscheiden sich. Ein gemeinsamer Eintrag zwingt zur Einstufung nach dem riskantesten Zweck — dann gelten für alle drei Pflichten, die nur für einen nötig wären.
+Nicht je Werkzeug. Ein Sprachmodell, das in drei Fachbereichen für drei Zwecke läuft, braucht drei Einträge: Einstufung, Betroffene und Aufsicht unterscheiden sich. Ein gemeinsamer Eintrag zwingt zur Einstufung nach dem riskantesten Zweck – dann gelten für alle drei Pflichten, die nur für einen nötig wären.
 
-Die Probe für einen brauchbaren Einsatzzweck ist ein Satz mit einem Verb. „Sprachmodell" ist keiner. „Fasst eingehende Supportanfragen zusammen und schlägt eine Kategorie vor" ist einer — und daran ist erkennbar, dass die Ausgabe eine Vorsortierung beeinflusst.
+Die Probe für einen brauchbaren Einsatzzweck ist ein Satz mit einem Verb. „Sprachmodell" ist keiner. „Fasst eingehende Supportanfragen zusammen und schlägt eine Kategorie vor" ist einer – und daran ist erkennbar, dass die Ausgabe eine Vorsortierung beeinflusst.
 
 ## Die drei Felder, die am häufigsten fehlen
 
@@ -40,19 +40,19 @@ Die Probe für einen brauchbaren Einsatzzweck ist ein Satz mit einem Verb. „Sp
 
 ## Der Rollenwechsel
 
-Ein Betreiber wird nach Art. 25 zum Anbieter, wenn er seinen Namen auf ein Hochrisikosystem setzt, es wesentlich ändert, seine Zweckbestimmung ändert — oder ein nicht als Hochrisiko bestimmtes System für einen Hochrisikozweck einsetzt.
+Ein Betreiber wird nach Art. 25 zum Anbieter, wenn er seinen Namen auf ein Hochrisikosystem setzt, es wesentlich ändert, seine Zweckbestimmung ändert – oder ein nicht als Hochrisiko bestimmtes System für einen Hochrisikozweck einsetzt.
 
-Die ersten drei Fälle haben einen Anlass, an dem jemand innehalten könnte. Der vierte hat keinen: kein Vertrag, keine Codeänderung. Es genügt, ein allgemeines Werkzeug in einem Anhang-III-Bereich einzusetzen — ein Sprachmodell, das Bewerbungen vorsortiert; ein Textwerkzeug, das Kündigungsentwürfe schreibt.
+Die ersten drei Fälle haben einen Anlass, an dem jemand innehalten könnte. Der vierte hat keinen: kein Vertrag, keine Codeänderung. Es genügt, ein allgemeines Werkzeug in einem Anhang-III-Bereich einzusetzen – ein Sprachmodell, das Bewerbungen vorsortiert; ein Textwerkzeug, das Kündigungsentwürfe schreibt.
 
 ## Zuständigkeit
 
-Drei Rollen je Eintrag, mit Namen: Eigentümer, Prüfer, Freigebender. Der Eigentümer sitzt im **Fachbereich**, nicht in der Compliance — eine zentrale Stelle, die achtzig Einträge pflegt, kann bei keinem sagen, ob er noch stimmt. Eigentümer und Prüfer dürfen nicht dieselbe Person sein; alles andere lässt sich in kleinen Organisationen zusammenlegen.
+Drei Rollen je Eintrag, mit Namen: Eigentümer, Prüfer, Freigebender. Der Eigentümer sitzt im **Fachbereich**, nicht in der Compliance – eine zentrale Stelle, die achtzig Einträge pflegt, kann bei keinem sagen, ob er noch stimmt. Eigentümer und Prüfer dürfen nicht dieselbe Person sein; alles andere lässt sich in kleinen Organisationen zusammenlegen.
 
 Eine nützliche Auswertung, die selten gemacht wird: die Zuständigkeitstabelle nach Häufigkeit sortieren. Wer achtzehnmal als Eigentümer steht, ist überlastet, und das fällt sonst erst bei der Kündigung auf.
 
 ## Warum ein Verbot nicht hilft
 
-Schatten-KI entsteht selten aus Trotz. Jemand hatte eine Aufgabe, ein Werkzeug half, und es gab keinen erkennbaren Weg, das anzumelden. Ein Verbot verlagert die Nutzung auf private Geräte, wo sie unsichtbar wird und das Unternehmen weder Vertrag noch Kontrolle hat. Wirksamer ist ein Aufnahmeweg mit weniger Aufwand als der Umweg — acht Felder, nicht vierzig.
+Schatten-KI entsteht selten aus Trotz. Jemand hatte eine Aufgabe, ein Werkzeug half, und es gab keinen erkennbaren Weg, das anzumelden. Ein Verbot verlagert die Nutzung auf private Geräte, wo sie unsichtbar wird und das Unternehmen weder Vertrag noch Kontrolle hat. Wirksamer ist ein Aufnahmeweg mit weniger Aufwand als der Umweg – acht Felder, nicht vierzig.
 
 ## Was nicht gelöscht wird
 
@@ -62,15 +62,15 @@ Nichts. Abgeschaltete Systeme behalten ihren Eintrag mit Status und Datum; geän
 
 1. [Warum das Inventar zuerst kommt](./knowledge-base/eu-ai-act/overview.md)
 2. [Was einen Eintrag braucht](./knowledge-base/eu-ai-act/definitions.md)
-3. [Anbieter und Modelle finden](./knowledge-base/eu-ai-act/provider-and-model-registers.md) — die Suche
+3. [Anbieter und Modelle finden](./knowledge-base/eu-ai-act/provider-and-model-registers.md) – die Suche
 4. [Die Felder](./knowledge-base/eu-ai-act/inventory-fields.md)
 5. [Zuständigkeitsmodell](./templates/ownership-model.md) entscheiden
 6. [Beispielregister](./templates/example-ai-system-register.md) ansehen
 7. [Felderklärung](./templates/inventory-field-dictionary.md) an die Fachbereiche geben
 8. [Inventareintrag](./templates/ai-system-inventory-template.md) füllen
-9. [Prüfablauf](./templates/review-workflow.md) einrichten — **vor** dem Ende der Erstaufnahme
+9. [Prüfablauf](./templates/review-workflow.md) einrichten – **vor** dem Ende der Erstaufnahme
 10. [Prüfliste](./checklist.md) anwenden
 
 ---
 
-Keine Rechtsberatung. Stand: Oktober 2026.
+Keine Rechtsberatung. Stand: November 2026.

@@ -4,11 +4,11 @@ Dieses Repository beschreibt ein Verfahren, kein Produkt. Es lebt davon, dass Le
 
 ## Besonders willkommen
 
-- **Fundorte, die hier fehlen** — eine Quelle, über die Sie Systeme gefunden haben, die keine der fünf gefunden hätte
-- **Felder, die sich als überflüssig erwiesen haben** — und solche, die gefehlt haben, als es darauf ankam
-- **Erfahrungen mit dem Aufnahmeweg** — ab welcher Feldzahl er umgangen wurde
-- **Rückmeldungen aus Prüfungen** — wonach tatsächlich gefragt wurde
-- **Korrekturen an Rechtsbezügen** — mit Fundstelle
+- **Fundorte, die hier fehlen** – eine Quelle, über die Sie Systeme gefunden haben, die keine der fünf gefunden hätte
+- **Felder, die sich als überflüssig erwiesen haben** – und solche, die gefehlt haben, als es darauf ankam
+- **Erfahrungen mit dem Aufnahmeweg** – ab welcher Feldzahl er umgangen wurde
+- **Rückmeldungen aus Prüfungen** – wonach tatsächlich gefragt wurde
+- **Korrekturen an Rechtsbezügen** – mit Fundstelle
 - **Übersetzungen** einzelner Dokumente
 
 Besonders interessant sind Fälle, in denen ein System erst im zweiten oder dritten Durchlauf aufgetaucht ist. Daran lernt man mehr als an den gefundenen.
@@ -17,7 +17,7 @@ Besonders interessant sind Fälle, in denen ein System erst im zweiten oder drit
 
 - Reine Umformulierungen ohne inhaltliche Änderung
 - Weitere Felder ohne Begründung, wofür sie gebraucht werden. Ein Register mit vierzig Feldern, von denen zwölf gefüllt sind, ist schlechter als eines mit achtzehn, die stimmen
-- Weitere Beispiele für klare Fälle — hilfreich sind die unklaren
+- Weitere Beispiele für klare Fälle – hilfreich sind die unklaren
 
 ## Was hier nicht wiederholt wird
 
@@ -37,4 +37,4 @@ Beispieldaten bitte erfinden. Die Einträge in [example-ai-system-register.md](.
 
 ## Kodierung
 
-Alle Dateien sind UTF-8. Das klingt selbstverständlich, war es in diesem Repository aber eine Weile nicht — deutsche Umlaute erschienen auf GitHub als Ersatzzeichen. Wer unter Windows arbeitet, prüft das vor dem Commit.
+Alle Dateien sind UTF-8. Das klingt selbstverständlich, war es in diesem Repository aber eine Weile nicht – deutsche Umlaute erschienen auf GitHub als Ersatzzeichen. Wer unter Windows arbeitet, prüft das vor dem Commit.
